@@ -11,7 +11,7 @@ dependencies {
 ```
 In your `gradle.properties`, set:
 ```groovy
-cauldronapi_version = [version] // without [ ] 'bracket'
+cauldronapi_version = [version] // without [ ] 'bracket' cauldronapi_version = 0.1.1
 
 ```
 Version : [![](https://jitpack.io/v/AdaptorMC/CauldronApi.svg)](https://jitpack.io/#AdaptorMC/CauldronApi)
