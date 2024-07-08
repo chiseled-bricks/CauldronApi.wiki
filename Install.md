@@ -1,5 +1,3 @@
-### Installing
-
 Add the following to your `build.gradle`:
 
 ```groovy
